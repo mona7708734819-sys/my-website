@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        :root {
+            --primary: #2a9d8f;
+            --dark: #264653;
+            --light: #f4f1de;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .vehicle-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .vehicle-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .content h3 {
+            margin: 0 0 10px 0;
+            color: var(--dark);
+        }
+
+        .content p {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #21867a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Choose Your Ride</h1>
+        <p>Comfortable travel options for every destination</p>
+    </div>
+
+    <div class="container">
+        <div class="vehicle-card">
+            
+            <img src="air-india-1.avif" alt="Airplane" height="300" width="300" class="vehicle-image">
+            <div class="content">
+                <h3>International Flights</h3>
+                <p>Reach your destination in record time with our premium airline partners. Global coverage and 24/7 support.</p>
+                <a href="#" class="btn">Book Flight</a>
+            </div>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="tourist-bus-service--kochi.jpg" alt="Airplane" height="300" width="300" class="vehicle-image">
+            <div class="content">
+                <h3>Luxury Tourist Bus</h3>
+                <p>Enjoy the scenic route in our AC sleepers. Perfect for group tours and budget-friendly regional travel.</p>
+                <a href="#" class="btn">View Routes</a>
+            </div>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="bullet-train-NHSRCL-e1660044251123-1068x601.webp" alt="" height="300" width="300" class="vehicle-image">
+            <div class="content">
+                <h3>High-Speed Rail</h3>
+                <p>Comfortable, eco-friendly, and scenic. The best way to travel between city centers without the airport hassle.</p>
+                <a href="#" class="btn">Check Schedule</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

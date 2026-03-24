@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<body>
+    <section class="hotels">
+    <div class="section-header">
+        <h2>Top-Rated Stays</h2>
+        <p>Hand-picked luxury and boutique hotels for your next stay.</p>
+    </div>
+
+    <div class="hotel-grid">
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Luxury Resort">
+                <span class="tag">Bestseller</span>
+            </div>
+            <div class="hotel-content">
+                <div class="rating">★ 4.9 (1.2k reviews)</div>
+                <h3>The Azure Palms Resort</h3>
+                <p class="location">📍 bali, Indonesia</p>
+                <div class="amenities">
+                    <span>🏊 Pool</span>
+                    <span>📶 Free Wi-Fi</span>
+                    <span>🍹 All-Inclusive</span>
+                </div>
+                <hr>
+                <div class="hotel-footer">
+                    <span class="price"><strong>$240</strong> / night</span>
+                    <button class="btn-book">Check Availability</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="premium_photo-1661923725782-f73c990fbddf.avif" alt="Alpine Lodge">
+                <span class="tag">Eco-Friendly</span>
+            </div>
+            <div class="hotel-content">
+                <div class="rating">★ 4.8 (850 reviews)</div>
+                <h3>Summit Peaks Lodge</h3>
+                <p class="location">📍 alappuzha</p>
+                <div class="amenities">
+                    <span>🏔️ Mountain View</span>
+                    <span>🔥 Fireplace</span>
+                    <span>☕ Breakfast Incl.</span>
+                </div>
+                <hr>
+                <div class="hotel-footer">
+                    <span class="price"><strong>$185</strong> / night</span>
+                    <button class="btn-book">Check Availability</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+    .hotels {
+    padding: 5rem 10%;
+    background-color: #ffffff;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #222;
+}
+
+.section-header p {
+    color: #777;
+    margin-top: 0.5rem;
+}
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.hotel-card {
+    border: 1px solid #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.hotel-card:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.hotel-image {
+    position: relative;
+    height: 220px;
+}
+
+.hotel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff4d4d;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.hotel-content {
+    padding: 1.5rem;
+}
+
+.rating {
+    font-size: 0.85rem;
+    color: #ffa500;
+    margin-bottom: 0.5rem;
+}
+
+.hotel-content h3 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.location {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.amenities {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.amenities span {
+    background: #f0f2f5;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    color: #555;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 1rem;
+}
+
+.hotel-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hotel-footer .price {
+    font-size: 1rem;
+    color: #333;
+}
+
+.btn-book {
+    background: transparent;
+    border: 2px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-book:hover {
+    background: #ff4d4d;
+    color: white;
+}
+</style>
+</body>
+</html>

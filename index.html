@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOrSuthalama</title>
+</head>
+<body>
+    
+    
+    <title>OOrSuthalama| Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+
+    <header>
+        <nav>
+            <div class="logo">OOrSuthalama</div>
+            <ul>
+              
+                <li><a href="destination.html">Destination🏝️</a></li>
+                <li><a href="hotels.html">Hotels🏬</a></li>
+                <li><a href="transport.html">Transport ✈️</a></li>
+                <li><button><a href="sign up.html">Sign up </a></button></li>
+                <li><a href="Booking Conformation.html">Booking conformation 👍</a></li>
+                
+                
+    
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Escape the ordinary</h1>
+            <p>Discover hidden gems and book your next escape.</p>
+
+           <div>
+
+</div>
+            
+            <div class="search-container">
+                
+                <input type="text" id="place" placeholder="Where to go?">
+                <input type="date" id="date">
+                <button onclick="explorePlace()">Explore</button>
+                <div id="result"></div>
+
+                <script>
+                    function explorePlace() {
+                        window. location.href = "destination.html";
+                    }
+                </script>
+                
+
+<script>
+
+function explorePlace() {
+
+let place = document.getElementById("place").value;
+
+// empty check
+if(place == ""){
+alert("Enter a place");
+return;
+}
+
+// redirect with data
+window.location.href = "destination.html?place=" + place;
+
+}
+</script>
+</script>
+
+</body>
+</html>
+            </div>
+        </div>
+
+    </header>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(98, 4, 4, 0.3), rgba(233, 181, 181, 0.3)), 
+                url('istockphoto-1450094329-612x612.jpg');
+    background-size: cover;
+    background-position: center;
+    color: rgb(19, 11, 63);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 10%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    background-color: rgb(255, 250, 249);
+    font-weight: 500;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 15vh;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.search-container {
+    background: rgba(238, 230, 231, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem;
+    border-radius: 50px;
+    display: inline-flex;
+    gap: 10px;
+    margin-top: 2rem;
+}
+
+input, .btn-search {
+    padding: 1rem 1.5rem;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+
+.btn-search {
+    background-color: #f08c8c;
+    color: rgb(198, 119, 237);
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-search:hover {
+    background-color:rgb(38, 11, 246);
+}
+
+    .destinations {
+    padding: 5rem 10%;
+    background-color: #15b985;
+}
+
+.destinations h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #c4d22d;
+    text-align: center;
+}
+
+.dest-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap; /* Makes it responsive */
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background: rgb(144, 13, 93);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 1.5rem;
+}
+
+.card-info h3 {
+    margin-bottom: 0.5rem;
+    color: #8fe5f2;
+}
+
+.card-info p {
+    color: #1d819f;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-weight: bold;
+    color: rgb(217, 49, 175);
+    font-size: 1.1rem;
+}
+
+
+
+</body>
+</html>
+</body>
+</html>
